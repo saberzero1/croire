@@ -175,7 +175,7 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
     opencode = {
-      url = "github:anomalyco/opencode?ref=v2.4.2";
+      url = "github:anomalyco/opencode?ref=v2.4.3";
       # inputs.nixpkgs.follows = "nixpkgs-unstable";
     };
 
