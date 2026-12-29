@@ -80,15 +80,15 @@ in
             terminal = false;
             mimeType = [ "text/plain" ];
           };
-          "ranger" = {
-            name = "Ranger";
-            comment = "TUI File Explorer";
-            icon = "${self}/assets/icons/ssd.png";
-            exec = "${pkgs.wezterm}/bin/wezterm -e ${pkgs.ranger}/bin/ranger %F";
-            categories = [ "Application" ];
-            terminal = false;
-            mimeType = [ "text/plain" ];
-          };
+          # "ranger" = {
+          #   name = "Ranger";
+          #   comment = "TUI File Explorer";
+          #   icon = "${self}/assets/icons/ssd.png";
+          #   exec = "${pkgs.wezterm}/bin/wezterm -e ${pkgs.ranger}/bin/ranger %F";
+          #   categories = [ "Application" ];
+          #   terminal = false;
+          #   mimeType = [ "text/plain" ];
+          # };
           "geforce-now-appimage" = {
             name = "GeForce NOW (AppImage)";
             comment = "Cloud Gaming";

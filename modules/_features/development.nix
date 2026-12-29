@@ -338,11 +338,11 @@ in
 
       home.file = {
         # File managers
-        ranger = {
-          target = ".config/ranger";
-          source = "${self}/programs/ranger";
-          recursive = true;
-        };
+        # ranger = {
+        #   target = ".config/ranger";
+        #   source = "${self}/programs/ranger";
+        #   recursive = true;
+        # };
 
         # Backup/sync
         rclone = {

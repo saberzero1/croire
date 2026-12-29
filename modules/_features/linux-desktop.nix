@@ -57,7 +57,7 @@ in
         };
         "org/gnome/shell" = {
           favorite-apps = [
-            "ranger.desktop"
+            # "ranger.desktop"
             "zen.desktop"
             "obsidian.desktop"
             "discord.desktop"
